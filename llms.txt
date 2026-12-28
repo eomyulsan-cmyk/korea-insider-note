@@ -1,0 +1,20 @@
+# Korea Insider Note
+
+> Honest, practical 3-minute guides to traveling Korea like a local. English-language guides for foreign visitors: apps, transit cards, airports, trains, tax refunds and survival Korean phrases. New guide every Monday, Wednesday and Friday.
+
+## What this site is
+
+- Independent English-language Korea travel guide. Not affiliated with Google, NAVER, Kakao or any card issuer, brand or transit operator.
+- Each guide is a 3-minute newsletter-style read: a 3-line summary, the core explanation, a step-by-step fix, copy-paste Korean where useful, mistakes/FAQ, and a dated fact-check line.
+- Facts are checked against official sources (app help centers, government releases, operator sites). Checked dates are shown on every guide.
+- Currency is KRW (₩). All prices are the publicly listed price at the checked date; confirm before relying on them.
+
+## Pages
+
+- [Home](https://eomyulsan-cmyk.github.io/korea-insider-note/): latest guide, next in the queue, what this site is, newsletter note
+- [Why Google Maps Walking Fails in Korea (And the 2 Apps That Fix It in 5 Minutes)](https://eomyulsan-cmyk.github.io/korea-insider-note/posts/google-maps-not-working-korea.html): Google Maps has no walking/driving directions in Korea as of Dec 29, 2026; how to set NAVER Map and KakaoMap to English in 5 minutes; Korean phrases for the street; 4 FAQs
+
+## Contact
+
+- Substack newsletter edition: launching soon (no sign-up form live yet).
+- Site source: https://github.com/eomyulsan-cmyk/korea-insider-note

@@ -1,0 +1,5 @@
+# Korea Insider Note robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://eomyulsan-cmyk.github.io/korea-insider-note/sitemap.xml
