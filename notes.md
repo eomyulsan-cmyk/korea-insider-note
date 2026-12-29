@@ -40,9 +40,22 @@ _Last updated: 2026-12-29 KST._
 - KakaoMap: Korean + English; menu paths vary by version → look for the word `언어`. Basic search/directions work without login; saving needs a Kakao account.
 - Sources: Google Maps Platform coverage page; Korea Herald Feb 27, 2026 ("Korea clears exporting map data for Google, ends 19-year dispute"); Ministry of Land/Infrastructure statement Nov 13, 2026; NAVER help center 8275.
 
+## Multilingual structure (set up 2026-12-29, not pushed yet)
+- Canonical site now has 3 language editions: EN (`/`), ES (`/es/`), FR (`/fr/`) — home + Guide 01 each.
+- Every page: top `EN | ES | FR` language switch (`.lang-switch`) + `<link rel="alternate" hreflang="en|es|fr|x-default">` (x-default = EN). `sitemap.xml` carries `xhtml:link` alternates for all 6 URLs.
+- ES/FR guides keep the same structure: Hangul + romanization + meaning + copy button (button labels localised via `data-copied` / `data-copy-fail`; `app.js` falls back to English).
+- Honest note in ES/FR: NAVER Map / KakaoMap interfaces are English (not Spanish/French) — ES/FR text says so explicitly.
+- **BTS corner** (fixed block at the bottom of every guide, `.bts-corner`, BTS purple accent; checked 2026-12-29):
+  - Yongsan, Seoul: HYBE HQ, 42 Hangang-daero. HYBE INSIGHT museum closed Jan 15, 2023 (official notice at hybeinsight.com); 1F opens only for Weverse-reserved pop-ups (2026 guides/reports); outside = quick photo stop.
+  - Gangneung: BTS Bus Stop on Hyangho Beach, Jumunjin — road address 강원특별자치도 강릉시 주문진읍 주문북로 222-30 (Gangneung city / KTO listing, also 향호리 8-39 lot address); album jacket for 2017 *You Never Walk Alone*; rebuilt photo zone, free, 24 h; no real bus stops there.
+  - Sources used: hybeinsight.com closure notice; Gangneung city disability-tourism listing / Korea Tourism Organization (visitkorea) listing; 2026 K-pop guide reports on HYBE 1F pop-ups (Weverse booking). No schedules, lineups or rumours are included.
+- Card-news text decks (MimicCanvas, 8 cards, 1080×1080): `cards-ep01-en.md`, `cards-ep01-es.md`, `cards-ep01-fr.md`.
+- Substack ES/FR drafts: `substack-ep01-es-draft.md`, `substack-ep01-fr-draft.md` — publications created 2026-12-29 (empty): https://koreainsidernotees.substack.com (Korea Insider Note Español) and https://koreainsidernotefr.substack.com (Korea Insider Note Français). Blogger ES/FR created too: https://koreainsidernotees.blogspot.com (blogId 4665302773569715238), https://koreainsidernotefr.blogspot.com (blogId 9013307631049362833). Medium: already logged in (@eomyulsan). WordPress.com: not logged in, account not confirmed, no sign-up done. See `distribution-platforms.md` for details.
+- **Push is pending user confirmation** — live site still shows EN only.
+
 ## Style guardrails
-- English only (pilot). Short sentences, scannable subheads, bold keywords at the front of list items.
-- Korean phrase always: **Hangul** + *romanization* + "meaning".
+- Canonical site in three languages: English (x-default), Spanish, French. Korean phrase always: **Hangul** + *romanization* + "meaning" in the page's language.
+- Short sentences, scannable subheads, bold keywords at the front of list items.
 - 3-line summary box at the top of every guide.
 - Fact-check date pill in the byline; update `dateModified` if facts change.
 - Do not claim first-hand experience we don't have; attribute facts to sources.

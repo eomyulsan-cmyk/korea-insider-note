@@ -27,17 +27,19 @@
     if (!btn) return;
     var value = btn.getAttribute("data-copy");
     if (!value) return;
+    if (!btn.dataset.copyLabel) btn.dataset.copyLabel = btn.textContent;
+    var copiedLabel = btn.getAttribute("data-copied") || "Copied";
+    var failLabel = btn.getAttribute("data-copy-fail") || "Press & hold";
     copyText(value).then(function () {
-      var prev = btn.textContent;
-      btn.textContent = "Copied";
+      btn.textContent = copiedLabel;
       btn.classList.add("copied");
       window.setTimeout(function () {
-        btn.textContent = prev;
+        btn.textContent = btn.dataset.copyLabel;
         btn.classList.remove("copied");
       }, 1400);
     }).catch(function () {
-      btn.textContent = "Press & hold";
-      window.setTimeout(function () { btn.textContent = "Copy"; }, 1400);
+      btn.textContent = failLabel;
+      window.setTimeout(function () { btn.textContent = btn.dataset.copyLabel; }, 1400);
     });
   });
 

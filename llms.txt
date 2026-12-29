@@ -1,20 +1,36 @@
 # Korea Insider Note
 
-> Honest, practical 3-minute guides to traveling Korea like a local. English-language guides for foreign visitors: apps, transit cards, airports, trains, tax refunds and survival Korean phrases. New guide every Monday, Wednesday and Friday.
+> Honest, practical 3-minute guides to traveling Korea like a local. Published in English (main edition), Spanish and French: apps, transit cards, airports, trains, tax refunds and survival Korean phrases. New guide every Monday, Wednesday and Friday.
 
 ## What this site is
 
-- Independent English-language Korea travel guide. Not affiliated with Google, NAVER, Kakao or any card issuer, brand or transit operator.
+- Independent travel guide about Korea, not affiliated with Google, NAVER, Kakao, HYBE or any card issuer, brand or transit operator.
 - Each guide is a 3-minute newsletter-style read: a 3-line summary, the core explanation, a step-by-step fix, copy-paste Korean where useful, mistakes/FAQ, and a dated fact-check line.
-- Facts are checked against official sources (app help centers, government releases, operator sites). Checked dates are shown on every guide.
+- Facts are checked against official sources (app help centers, government releases, operator sites, official tourism listings). Checked dates are shown on every guide.
 - Currency is KRW (₩). All prices are the publicly listed price at the checked date; confirm before relying on them.
+- Three language editions of every page: English (x-default), Spanish, French, linked with `hreflang` (en / es / fr / x-default = English).
+
+## Language editions
+
+- English (main): https://eomyulsan-cmyk.github.io/korea-insider-note/
+- Español: https://eomyulsan-cmyk.github.io/korea-insider-note/es/
+- Français: https://eomyulsan-cmyk.github.io/korea-insider-note/fr/
 
 ## Pages
 
-- [Home](https://eomyulsan-cmyk.github.io/korea-insider-note/): latest guide, next in the queue, what this site is, newsletter note
-- [Why Google Maps Walking Fails in Korea (And the 2 Apps That Fix It in 5 Minutes)](https://eomyulsan-cmyk.github.io/korea-insider-note/posts/google-maps-not-working-korea.html): Google Maps has no walking/driving directions in Korea as of Dec 29, 2026; how to set NAVER Map and KakaoMap to English in 5 minutes; Korean phrases for the street; 4 FAQs
+- [Home (EN)](https://eomyulsan-cmyk.github.io/korea-insider-note/): latest guide, next in the queue, what this site is, newsletter note
+- [Why Google Maps Walking Fails in Korea (And the 2 Apps That Fix It in 5 Minutes) (EN)](https://eomyulsan-cmyk.github.io/korea-insider-note/posts/google-maps-not-working-korea.html): Google Maps has no walking/driving directions in Korea as of Dec 29, 2026; how to set NAVER Map and KakaoMap to English in 5 minutes; Korean phrases for the street; 4 FAQs; BTS corner
+- [Inicio (ES)](https://eomyulsan-cmyk.github.io/korea-insider-note/es/): guía más reciente, próximas guías, qué es el sitio
+- [Por qué Google Maps no sirve para caminar en Corea (ES)](https://eomyulsan-cmyk.github.io/korea-insider-note/es/posts/google-maps-not-working-korea.html): mismo contenido, interfaz de las apps en inglés; frases en coreano con romanización y significado; rincón BTS
+- [Accueil (FR)](https://eomyulsan-cmyk.github.io/korea-insider-note/fr/): guide le plus récent, guides à venir, ce qu'est le site
+- [Pourquoi Google Maps ne fonctionne pas à pied en Corée (FR)](https://eomyulsan-cmyk.github.io/korea-insider-note/fr/posts/google-maps-not-working-korea.html): même contenu, interface des applis en anglais ; phrases en coréen avec romanisation et sens ; coin BTS
+
+## BTS corner (fixed footer block on every guide · checked 2026-12-29)
+
+- HYBE headquarters, Yongsan, Seoul (42 Hangang-daero): the HYBE INSIGHT museum inside closed Jan 15, 2023 (official HYBE INSIGHT notice); the ground floor opens only for pop-ups reserved on Weverse — outside is a quick photo stop, not a tour.
+- BTS Bus Stop, Hyangho Beach, Jumunjin, Gangneung (강원특별자치도 강릉시 주문진읍 주문북로 222-30): the seaside bus stop from BTS's 2017 "You Never Walk Alone" album jacket, rebuilt as a free, 24-hour photo zone; no real bus stops there (Gangneung city / Korea Tourism Organization listing).
 
 ## Contact
 
-- Substack newsletter edition: launching soon (no sign-up form live yet).
+- Substack newsletter edition: launching soon (EN `koreainsidernote`; ES / FR publications planned, not live yet; no sign-up form live).
 - Site source: https://github.com/eomyulsan-cmyk/korea-insider-note
