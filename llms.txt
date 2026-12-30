@@ -18,17 +18,22 @@
 
 ## Pages
 
-- [Home (EN)](https://eomyulsan-cmyk.github.io/korea-insider-note/): latest guide, next in the queue, what this site is, newsletter note
+- [Home (EN)](https://eomyulsan-cmyk.github.io/korea-insider-note/): latest guide, earlier guides, next in the queue, what this site is, newsletter note
+- [T-money vs. Climate Card vs. WOWPASS: Which Card Actually Saves You Money? (EN)](https://eomyulsan-cmyk.github.io/korea-insider-note/posts/tmoney-climate-card-wowpass.html): 2026 Seoul fares (subway ₩1,550, city bus ₩1,500); T-money (₩3,000–5,000 card, cash top-up, refund limits), Climate Card short-term pass (1/2/3/5/7 days ₩5,000–₩20,000 + ₩3,000 card, no boarding at Incheon Airport), WOWPASS (₩6,000 card, two balances); comparison table; 6 copy-paste Korean phrases; 4 FAQs; 8 card-news slides; BTS corner (checked Dec 30, 2026)
 - [Why Google Maps Walking Fails in Korea (And the 2 Apps That Fix It in 5 Minutes) (EN)](https://eomyulsan-cmyk.github.io/korea-insider-note/posts/google-maps-not-working-korea.html): Google Maps has no walking/driving directions in Korea as of Dec 29, 2026; how to set NAVER Map and KakaoMap to English in 5 minutes; Korean phrases for the street; 4 FAQs; BTS corner
-- [Inicio (ES)](https://eomyulsan-cmyk.github.io/korea-insider-note/es/): guía más reciente, próximas guías, qué es el sitio
+- [Inicio (ES)](https://eomyulsan-cmyk.github.io/korea-insider-note/es/): guía más reciente, guías anteriores, próximas guías, qué es el sitio
+- [T-money vs. Climate Card vs. WOWPASS: ¿qué tarjeta te ahorra dinero de verdad? (ES)](https://eomyulsan-cmyk.github.io/korea-insider-note/es/posts/tmoney-climate-card-wowpass.html): mismo contenido que la guía EN; tablas, frases en coreano con romanización y significado; 8 tarjetas informativas; rincón BTS
 - [Por qué Google Maps no sirve para caminar en Corea (ES)](https://eomyulsan-cmyk.github.io/korea-insider-note/es/posts/google-maps-not-working-korea.html): mismo contenido, interfaz de las apps en inglés; frases en coreano con romanización y significado; rincón BTS
-- [Accueil (FR)](https://eomyulsan-cmyk.github.io/korea-insider-note/fr/): guide le plus récent, guides à venir, ce qu'est le site
+- [Accueil (FR)](https://eomyulsan-cmyk.github.io/korea-insider-note/fr/): guide le plus récent, guides précédents, guides à venir, ce qu'est le site
+- [T-money vs. Climate Card vs. WOWPASS : quelle carte vous fait vraiment économiser ? (FR)](https://eomyulsan-cmyk.github.io/korea-insider-note/fr/posts/tmoney-climate-card-wowpass.html): même contenu que le guide EN ; tableaux, phrases en coréen avec romanisation et sens ; 8 cartes infos ; coin BTS
 - [Pourquoi Google Maps ne fonctionne pas à pied en Corée (FR)](https://eomyulsan-cmyk.github.io/korea-insider-note/fr/posts/google-maps-not-working-korea.html): même contenu, interface des applis en anglais ; phrases en coréen avec romanisation et sens ; coin BTS
 
-## BTS corner (fixed footer block on every guide · checked 2026-12-29)
+## BTS corner (fixed footer block on every guide)
 
-- HYBE headquarters, Yongsan, Seoul (42 Hangang-daero): the HYBE INSIGHT museum inside closed Jan 15, 2023 (official HYBE INSIGHT notice); the ground floor opens only for pop-ups reserved on Weverse — outside is a quick photo stop, not a tour.
-- BTS Bus Stop, Hyangho Beach, Jumunjin, Gangneung (강원특별자치도 강릉시 주문진읍 주문북로 222-30): the seaside bus stop from BTS's 2017 "You Never Walk Alone" album jacket, rebuilt as a free, 24-hour photo zone; no real bus stops there (Gangneung city / Korea Tourism Organization listing).
+- Guide 02 (checked 2026-12-30): Gwanghwamun Square, Seoul — on March 21, 2026 BTS held "BTS THE COMEBACK LIVE | ARIRANG" there (first solo K-pop concert at the square; free tickets; Netflix livestream; album ARIRANG released March 20, 2026); HYBE estimated ~104,000 people; the square is above Gwanghwamun Station (Line 5). Sources: Weverse notice, Seoul city releases Mar 16 & 22, 2026, Yonhap, BBC.
+- Guide 01 (checked 2026-12-29):
+  - HYBE headquarters, Yongsan, Seoul (42 Hangang-daero): the HYBE INSIGHT museum inside closed Jan 15, 2023 (official HYBE INSIGHT notice); the ground floor opens only for pop-ups reserved on Weverse — outside is a quick photo stop, not a tour.
+  - BTS Bus Stop, Hyangho Beach, Jumunjin, Gangneung (강원특별자치도 강릉시 주문진읍 주문북로 222-30): the seaside bus stop from BTS's 2017 "You Never Walk Alone" album jacket, rebuilt as a free, 24-hour photo zone; no real bus stops there (Gangneung city / Korea Tourism Organization listing).
 
 ## Contact
 
