@@ -1094,10 +1094,10 @@ tr:last-child td { border-bottom: 0; }
 }
 
 .ht-shop-wrap { padding-bottom: 56px; }
-.ht-shop-wrap .ht-shop-card { margin-top: 0; }
+.ht-shop-wrap .ht-shop-card { margin: 0; }
 
 @media (max-width: 640px) {
-  .ht-shop-card { grid-template-columns: 1fr; }
+  .ht-shop-card { grid-template-columns: 1fr; margin-left: 16px; margin-right: 16px; }
   .ht-shop-card__media { aspect-ratio: 16 / 9; min-height: 0; }
   .ht-shop-card__media img { object-position: 52% 34%; }
   .ht-shop-card__body { padding: 18px 18px 18px; gap: 6px; }
