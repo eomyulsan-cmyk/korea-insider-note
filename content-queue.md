@@ -10,6 +10,15 @@ _Created 2026-12-29 (KST) · Pilot: GitHub Pages + Substack, English, Mon / Wed 
 - **Substack**: separate publication `koreainsidernote` (NEVER mix with `caminonote.substack.com`).
 - **Editorial rules**: 3-minute newsletter style · 3-line summary first · **Korean + romanization + meaning** for every phrase · 1 example per point · FAQ 4 · dated fact-check line · official links only (no unverified affiliate URLs) · JSON-LD `Article` + `FAQPage` + `BreadcrumbList` · absolute `canonical`/`og:url`.
 
+## Our shop banners — every page (added 2027-01-02)
+
+Every home and guide (EN/ES/FR) carries two honest **Hearth & Trail** shop banners, already styled in `style.css` (`.ht-ribbon`, `.ht-shop-card`). HTML for all three languages, Substack/Blogger inline versions and relative-path rules are in **`store-banner-snippets.md`** — copy from there, do not restyle.
+
+- **Top ribbon (`.ht-ribbon`, slim pine band)** — right after `</header>`, before `<main>` → **Payhip**: https://payhip.com/HearthTrail
+- **Bottom card (`.ht-shop-card`, editorial card)** — end of the article, right after `.article-foot-note` and before the closing `.wrap.article-body` (home: after the newsletter section, wrapped in `<div class="wrap ht-shop-wrap">`) → **Big Cartel**: https://hearthandtrail.bigcartel.com
+- Assets: `assets/shop/ht-plaid-shawl-96.webp` (ribbon thumb) · `assets/shop/ht-winter-desk-640.webp` (card photo). Relative prefix: root = `assets/…`, `posts/` + `es/` + `fr/` homes = `../assets/…`, `es/posts/` + `fr/posts/` = `../../assets/…`.
+- Keep the `Our shop` / `Sponsored: Hearth & Trail is our own shop.` labels, the five real product names, `$24.99–$54.99`, and `Free US shipping · 30-day returns · Ships from US warehouses` (US shipping only). No pop-ups, blinking, countdowns or fake discounts.
+
 ---
 
 ## Published
