@@ -975,6 +975,21 @@ tr:last-child td { border-bottom: 0; }
   .ht-ribbon__cta { padding: 5px 10px; font-size: .74rem; gap: 4px; }
 }
 
+@media (max-width: 380px) {
+  .ht-ribbon__inner { padding: 8px 12px; gap: 7px; }
+  .ht-ribbon__brand { font-size: .86rem; }
+  .ht-ribbon__tag { font-size: .54rem; letter-spacing: .06em; padding: 2px 6px 1px; }
+  .ht-ribbon__cta { font-size: .7rem; padding: 4px 9px; }
+}
+
+@media (max-width: 340px) {
+  .ht-ribbon__inner { padding: 7px 10px; gap: 6px; }
+  .ht-ribbon__brand { font-size: .82rem; }
+  .ht-ribbon__tag { font-size: .5rem; letter-spacing: .02em; padding: 2px 4px 1px; }
+  .ht-ribbon__cta { font-size: .66rem; padding: 4px 7px; }
+  .ht-ribbon__cta .arrow { display: none; }
+}
+
 /* Bottom: editorial shop card (end of the article / just before the footer) */
 
 .ht-shop-card {
