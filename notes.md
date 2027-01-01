@@ -1,6 +1,6 @@
 # Korea Insider Note — internal notes (not published to the site)
 
-_Last updated: 2026-12-30 KST._
+_Last updated: 2027-01-01 KST._
 
 ## Status at launch (2026-12-29)
 - Repo: `eomyulsan-cmyk/korea-insider-note` (public), local `/workspace/korea-insider-note/`.
@@ -77,6 +77,17 @@ _Last updated: 2026-12-30 KST._
   - **ES/FR cards**: not generated in MiriCanvas this run — text decks `cards-ep02-es.md`, `cards-ep02-fr.md` are ready for the same flow later.
 - **Preview screenshots (pre-compression draft)**: `downloads/korea-insider-ep02-{en,es,fr}-preview-2026-12-30.png`, `-fullpage-`, `-cardnews-section-`, mobile `korea-insider-ep02-en-mobile-2026-12-30.png`. Live screenshot after publish: `downloads/korea-insider-ep02-en-live-2026-12-30.png`.
 - **Status**: see the PUBLISHED block above (compressed, corrected, 8 cards, pushed 2026-12-30).
+
+## Guide 03 — PUBLISHED 2027-01-01 (KST) — EN/ES/FR
+
+- **Slug**: `incheon-airport-to-seoul-arex-vs-bus` — *Incheon Airport to Seoul: AREX vs. Airport Limousine Bus (Time, Cost, Luggage)* (ES: *Del aeropuerto de Incheon a Seúl: AREX vs. autobús limusina…* · FR: *De l'aéroport d'Incheon à Séoul : AREX ou bus limousine…*).
+- **Local files**: `posts/incheon-airport-to-seoul-arex-vs-bus.html` (EN) · `es/posts/…` · `fr/posts/…` · Substack drafts `substack-ep03-{en,es,fr}-draft.md` (not published by us; user posts them) · card decks `cards-ep03-es.md`, `cards-ep03-fr.md` (EN text = the PNG cards).
+- **Card-news gallery**: `#card-news` holds 8 PNG cards `assets/cards/ep03-en-card-01.png … ep03-en-card-08.png` (1080×1080, black `#000000`, white/gold/mint; English text, ES/FR pages reuse them with localised alt text).
+- **Approval**: drafted 2027-01-01 by the 3-per-week scheduled run (`draft_ready`, local only); 율산님 pressed `발행 승인` the same day — *"Korea Insider Note 3편 EN·ES·FR과 카드뉴스 8장을 GitHub Pages에 바로 발행 승인합니다."* — so Guide 03 went live 5 days ahead of its Wed 2027-01-06 queue slot.
+- **Publish-date alignment**: the draft's byline / `datePublished` / `article:published_time` read 2027-01-06 (queue slot); changed to 2027-01-01 (EN `January 1, 2027` · ES `1 de enero de 2027` · FR `1er janvier 2027`) in all 3 pages so the live date matches the actual publication day. Fact-check pill stays *Jan 1, 2027*.
+- **Home/site update**: EN/ES/FR homes now feature Guide 03 (tag *Airport Transfers*), list Guides 02 and 01 under *Earlier guides* ("3 guides so far"), queue shows 04–06 (06 Kakao T added), footer adds Guide 03; Guide 02's *next-up* block in all 3 languages now links straight to the live Guide 03; `sitemap.xml` = 12 URLs (3 homes lastmod 2027-01-01 + Guides 01–03 ×3); `llms.txt` lists Guide 03 in EN/ES/FR and its BTS corner fact.
+- **Facts (checked 2027-01-01)**: AREX Express ₩13,000 (T1 43 min · T2 51 min · last T1 22:48/T2 22:40) · all-stop ₩4,750 T1 / ₩5,350 T2 (59 min · last 23:38) · limousine 6001/6002/6015 ₩17,000 (2 bags free, extra ₩8,000) · night buses N6701 ₩18,000, N6000/N6002 ₩17,000, N6703 ₩18,000 (no Seoul bus 02:10–03:40) · BTS corner: Incheon Munhak Stadium — Jin solo encore 2025-10-31~11-01, ministry dome-arena candidate 2026-12-31.
+- **Status**: `published` in `content-queue.md`; live URLs https://eomyulsan-cmyk.github.io/korea-insider-note/posts/incheon-airport-to-seoul-arex-vs-bus.html (ES `/es/posts/…`, FR `/fr/posts/…`), cards at `/assets/cards/ep03-en-card-01.png … 08.png`. Substack/Blogger untouched. Live screenshot: `downloads/korea-insider-ep03-live-2027-01-01.png`.
 
 ## Style guardrails
 - Canonical site in three languages: English (x-default), Spanish, French. Korean phrase always: **Hangul** + *romanization* + "meaning" in the page's language.

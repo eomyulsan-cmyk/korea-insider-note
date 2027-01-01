@@ -14,22 +14,22 @@ _Created 2026-12-29 (KST) · Pilot: GitHub Pages + Substack, English, Mon / Wed 
 
 ## Published
 
-| # | Date (KST) | Title | Slug | Primary keyword |
-|---|---|---|---|---|
-| 01 | Tue 2026-12-29 | Why Google Maps Walking Fails in Korea (And the 2 Apps That Fix It in 5 Minutes) | `google-maps-not-working-korea` | google maps korea walking directions |
-| 02 | Wed 2026-12-30 | T-money vs. Climate Card vs. WOWPASS: Which Card Actually Saves You Money? | `tmoney-climate-card-wowpass` | tmoney vs wowpass vs climate card |
+| # | Date (KST) | Title | Slug | Primary keyword | URL (EN / ES / FR) |
+|---|---|---|---|---|---|
+| 01 | Tue 2026-12-29 | Why Google Maps Walking Fails in Korea (And the 2 Apps That Fix It in 5 Minutes) | `google-maps-not-working-korea` | google maps korea walking directions | https://eomyulsan-cmyk.github.io/korea-insider-note/posts/google-maps-not-working-korea.html · `/es/posts/` · `/fr/posts/` |
+| 02 | Wed 2026-12-30 | T-money vs. Climate Card vs. WOWPASS: Which Card Actually Saves You Money? | `tmoney-climate-card-wowpass` | tmoney vs wowpass vs climate card | https://eomyulsan-cmyk.github.io/korea-insider-note/posts/tmoney-climate-card-wowpass.html · `/es/posts/` · `/fr/posts/` |
+| 03 | Fri 2027-01-01 | Incheon Airport to Seoul: AREX vs. Airport Limousine Bus (Time, Cost, Luggage) | `incheon-airport-to-seoul-arex-vs-bus` | incheon airport to seoul | https://eomyulsan-cmyk.github.io/korea-insider-note/posts/incheon-airport-to-seoul-arex-vs-bus.html · `/es/posts/incheon-airport-to-seoul-arex-vs-bus.html` · `/fr/posts/incheon-airport-to-seoul-arex-vs-bus.html` |
 
 ---
 
-## Queue — 14 upcoming (Mon / Wed / Fri, 08:00 KST)
+## Queue — 13 upcoming (Mon / Wed / Fri, 08:00 KST)
 
-> Next up: **Guide 03** — Incheon Airport to Seoul: AREX vs. Airport Limousine Bus (queued for Wed 2027-01-06). Guide 02 was approved early and published on Wed 2026-12-30 (EN/ES/FR GitHub Pages + 8 card-news slides; Substack drafts in `substack-ep02-*-draft.md`, user posts those). Order is set by "search intent first": every title targets something a visitor types *before* or *during* landing.
+> Next up: **Guide 04** — How to Book KTX Trains With a Foreign Credit Card (queued for Fri 2027-01-08). Guide 03 was approved early and published on Fri 2027-01-01 (EN/ES/FR GitHub Pages + 8 card-news slides in `assets/cards/ep03-en-card-01..08.png`; Substack drafts in `substack-ep03-*-draft.md`, user posts those). Order is set by "search intent first": every title targets something a visitor types *before* or *during* landing.
 > **Status legend**: `planned` → not started · `draft_ready` → EN/ES/FR local drafts + card deck prepared, awaiting 율산님 approval (no push / no publish) · `published` → live.
 > Before writing each post: re-verify every price, fare, card name and app menu path via web search (facts age fast in Korea). If a fact cannot be verified, write "check at [official source]" instead of guessing.
 
 | # | Publish date | Title | Slug | Primary keyword | Angle / hook | Must-include | Affiliate slot (later) | Status |
 |---|---|---|---|---|---|---|---|---|
-| 03 | Wed 2027-01-06 | Incheon Airport to Seoul: AREX vs. Airport Limousine Bus (Time, Cost, Luggage) | `incheon-airport-to-seoul-arex-vs-bus` | incheon airport to seoul | If you have heavy bags and a hotel near a bus stop → limousine bus; if fastest/cheapest → AREX all-stop vs express. | Table: time, price, frequency, luggage rules, late-night options (night bus/N6000 series — verify); step-by-step ticket buying with foreign card; station exit tip. | Trip.com (airport transfers) | planned |
 | 04 | Fri 2027-01-08 | How to Book KTX Trains With a Foreign Credit Card (Without a Korean Phone Number) | `ktx-booking-foreign-card` | ktx booking foreign card | The Korail English site/app accepts foreign cards — the trick is the verification step; buy early for popular routes (Seoul–Busan, weekend). | Step list (sign-up, card verification, seat classes, e-ticket vs paper ticket), refund rules, Seoul station tip, FAQ 4. Verify current Korail policy. | Trip.com (rail/KR Pass) | planned |
 | 05 | Mon 2027-01-11 | Tax Refund at Olive Young & Stores: The 3 Steps Before You Leave | `tax-refund-korea-olive-young` | korea tax refund olive young | Minimum spend, passport at the counter, customs kiosk at the airport — do the steps in order or you lose the refund. | Threshold (verify current 15,000 KRW minimum and limits), immediate vs airport refund, kiosk walk-through, what you must show at customs. | Trip.com (shopping) | planned |
 | 06 | Wed 2027-01-13 | Kakao T Taxi: Set It Up in English and Pay With a Foreign Card | `kakao-t-taxi-english-setup` | kakao t taxi english | The app works in English; the pain is paying — link a foreign card or pay in the cab; avoid street-hail surprises. | Step list (install, language, payment, calling a cab, base fare & night surcharge), phrases for the driver (Korean + romanization), safety tips. Verify surcharge rates. | Trip.com (airport transfer) | planned |
